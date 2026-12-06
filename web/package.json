@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@kasten/core": "workspace:*",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "entities": "6.0.1",
     "jsqr": "1.4.0",
     "postal-mime": "4.2.0",
